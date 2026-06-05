@@ -32,7 +32,7 @@ USER node
 
 # Добавляем HEALTHCHECK (тервейсконтрол), чтобы Coolify знал, жив ли контейнер
 HEALTHCHECK --interval=30s --timeout=5s --start-period=5s --retries=3 \
-  CMD node -e "require('http').get('http://localhost:3000/api/boiler/status', (res) => res.statusCode === 200 ? process.exit(0) : process.exit(1))"
+  CMD node -e "require('http').get('http://localhost:3000/health', (res) => res.statusCode === 200 ? process.exit(0) : process.exit(1))"
 
 # Команда для запуска
 CMD ["npm", "start"]

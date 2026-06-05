@@ -95,6 +95,13 @@ app.get('/api/boiler/status', async (req, res) => {
     }
 });
 
+/**
+ * Простой эндпоинт для проверки здоровья (Healthcheck)
+ */
+app.get('/health', (req, res) => {
+    res.status(200).send('OK');
+});
+
 app.listen(PORT, () => {
     console.log(`[INFO] ts=${new Date().toISOString()} service=${SERVICE_NAME} message="Server started on port ${PORT}"`);
 });

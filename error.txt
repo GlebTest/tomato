@@ -1,0 +1,161 @@
+Building docker image started.
+2026-Jun-05 13:47:49.113351
+To check the current progress, click on Show Debug Logs.
+2026-Jun-05 13:47:55.034988
+========================================
+2026-Jun-05 13:47:55.065322
+Deployment failed: Command execution failed (exit code 1): docker exec x10pcrcz7d9yvpx0oocycef4 bash -c 'bash /artifacts/build.sh'
+2026-Jun-05 13:47:55.065322
+Error: #0 building with "default" instance using docker driver
+2026-Jun-05 13:47:55.065322
+2026-Jun-05 13:47:55.065322
+#1 [internal] load build definition from Dockerfile
+2026-Jun-05 13:47:55.065322
+#1 transferring dockerfile: 1.98kB done
+2026-Jun-05 13:47:55.065322
+#1 DONE 0.0s
+2026-Jun-05 13:47:55.065322
+2026-Jun-05 13:47:55.065322
+#2 [internal] load metadata for docker.io/library/node:18-alpine
+2026-Jun-05 13:47:55.065322
+#2 DONE 1.3s
+2026-Jun-05 13:47:55.065322
+2026-Jun-05 13:47:55.065322
+#3 [internal] load .dockerignore
+2026-Jun-05 13:47:55.065322
+#3 transferring context: 2B done
+2026-Jun-05 13:47:55.065322
+#3 DONE 0.0s
+2026-Jun-05 13:47:55.065322
+2026-Jun-05 13:47:55.065322
+#4 [internal] load build context
+2026-Jun-05 13:47:55.065322
+#4 transferring context: 4.78kB done
+2026-Jun-05 13:47:55.065322
+#4 DONE 0.0s
+2026-Jun-05 13:47:55.065322
+2026-Jun-05 13:47:55.065322
+#5 [builder 1/5] FROM docker.io/library/node:18-alpine@sha256:8d6421d663b4c28fd3ebc498332f249011d118945588d0a35cb9bc4b8ca09d9e
+2026-Jun-05 13:47:55.065322
+#5 resolve docker.io/library/node:18-alpine@sha256:8d6421d663b4c28fd3ebc498332f249011d118945588d0a35cb9bc4b8ca09d9e 0.0s done
+2026-Jun-05 13:47:55.065322
+#5 sha256:8d6421d663b4c28fd3ebc498332f249011d118945588d0a35cb9bc4b8ca09d9e 7.67kB / 7.67kB done
+2026-Jun-05 13:47:55.065322
+#5 sha256:929b04d7c782f04f615cf785488fed452b6569f87c73ff666ad553a7554f0006 1.72kB / 1.72kB done
+2026-Jun-05 13:47:55.065322
+#5 sha256:ee77c6cd7c1886ecc802ad6cedef3a8ec1ea27d1fb96162bf03dd3710839b8da 6.18kB / 6.18kB done
+2026-Jun-05 13:47:55.065322
+#5 DONE 0.1s
+2026-Jun-05 13:47:55.065322
+2026-Jun-05 13:47:55.065322
+#6 [builder 2/5] WORKDIR /app
+2026-Jun-05 13:47:55.065322
+#6 DONE 0.1s
+2026-Jun-05 13:47:55.065322
+2026-Jun-05 13:47:55.065322
+#7 [builder 3/5] COPY package*.json ./
+2026-Jun-05 13:47:55.065322
+#7 DONE 0.0s
+2026-Jun-05 13:47:55.065322
+2026-Jun-05 13:47:55.065322
+#8 [builder 4/5] RUN npm ci
+2026-Jun-05 13:47:55.065322
+#8 1.816 npm error code EUSAGE
+2026-Jun-05 13:47:55.065322
+#8 1.817 npm error
+2026-Jun-05 13:47:55.065322
+#8 1.817 npm error The `npm ci` command can only install with an existing package-lock.json or
+2026-Jun-05 13:47:55.065322
+#8 1.817 npm error npm-shrinkwrap.json with lockfileVersion >= 1. Run an install with npm@5 or
+2026-Jun-05 13:47:55.065322
+#8 1.817 npm error later to generate a package-lock.json file, then try again.
+2026-Jun-05 13:47:55.065322
+#8 1.817 npm error
+2026-Jun-05 13:47:55.065322
+#8 1.817 npm error Clean install a project
+2026-Jun-05 13:47:55.065322
+#8 1.817 npm error
+2026-Jun-05 13:47:55.065322
+#8 1.817 npm error Usage:
+2026-Jun-05 13:47:55.065322
+#8 1.817 npm error npm ci
+2026-Jun-05 13:47:55.065322
+#8 1.817 npm error
+2026-Jun-05 13:47:55.065322
+#8 1.817 npm error Options:
+2026-Jun-05 13:47:55.065322
+#8 1.817 npm error [--install-strategy <hoisted|nested|shallow|linked>] [--legacy-bundling]
+2026-Jun-05 13:47:55.065322
+#8 1.817 npm error [--global-style] [--omit <dev|optional|peer> [--omit <dev|optional|peer> ...]]
+2026-Jun-05 13:47:55.065322
+#8 1.817 npm error [--include <prod|dev|optional|peer> [--include <prod|dev|optional|peer> ...]]
+2026-Jun-05 13:47:55.065322
+#8 1.817 npm error [--strict-peer-deps] [--foreground-scripts] [--ignore-scripts] [--no-audit]
+2026-Jun-05 13:47:55.065322
+#8 1.817 npm error [--no-bin-links] [--no-fund] [--dry-run]
+2026-Jun-05 13:47:55.065322
+#8 1.817 npm error [-w|--workspace <workspace-name> [-w|--workspace <workspace-name> ...]]
+2026-Jun-05 13:47:55.065322
+#8 1.817 npm error [-ws|--workspaces] [--include-workspace-root] [--install-links]
+2026-Jun-05 13:47:55.065322
+#8 1.817 npm error
+2026-Jun-05 13:47:55.065322
+#8 1.817 npm error aliases: clean-install, ic, install-clean, isntall-clean
+2026-Jun-05 13:47:55.065322
+#8 1.817 npm error
+2026-Jun-05 13:47:55.065322
+#8 1.817 npm error Run "npm help ci" for more info
+2026-Jun-05 13:47:55.065322
+#8 1.821 npm error A complete log of this run can be found in: /root/.npm/_logs/2026-06-05T13_47_53_479Z-debug-0.log
+2026-Jun-05 13:47:55.065322
+#8 ERROR: process "/bin/sh -c npm ci" did not complete successfully: exit code: 1
+2026-Jun-05 13:47:55.065322
+------
+2026-Jun-05 13:47:55.065322
+> [builder 4/5] RUN npm ci:
+2026-Jun-05 13:47:55.065322
+1.817 npm error [--include <prod|dev|optional|peer> [--include <prod|dev|optional|peer> ...]]
+2026-Jun-05 13:47:55.065322
+1.817 npm error [--strict-peer-deps] [--foreground-scripts] [--ignore-scripts] [--no-audit]
+2026-Jun-05 13:47:55.065322
+1.817 npm error [--no-bin-links] [--no-fund] [--dry-run]
+2026-Jun-05 13:47:55.065322
+1.817 npm error [-w|--workspace <workspace-name> [-w|--workspace <workspace-name> ...]]
+2026-Jun-05 13:47:55.065322
+1.817 npm error [-ws|--workspaces] [--include-workspace-root] [--install-links]
+2026-Jun-05 13:47:55.065322
+1.817 npm error
+2026-Jun-05 13:47:55.065322
+1.817 npm error aliases: clean-install, ic, install-clean, isntall-clean
+2026-Jun-05 13:47:55.065322
+1.817 npm error
+2026-Jun-05 13:47:55.065322
+1.817 npm error Run "npm help ci" for more info
+2026-Jun-05 13:47:55.065322
+1.821 npm error A complete log of this run can be found in: /root/.npm/_logs/2026-06-05T13_47_53_479Z-debug-0.log
+2026-Jun-05 13:47:55.065322
+------
+2026-Jun-05 13:47:55.065322
+Dockerfile:14
+2026-Jun-05 13:47:55.065322
+--------------------
+2026-Jun-05 13:47:55.065322
+12 |
+2026-Jun-05 13:47:55.065322
+13 |     # Устанавливаем ВСЕ зависимости (включая devDependencies, если появятся)
+2026-Jun-05 13:47:55.065322
+14 | >>> RUN npm ci
+2026-Jun-05 13:47:55.065322
+15 |
+2026-Jun-05 13:47:55.065322
+16 |     # Копируем исходный код
+2026-Jun-05 13:47:55.065322
+--------------------
+2026-Jun-05 13:47:55.065322
+ERROR: failed to build: failed to solve: process "/bin/sh -c npm ci" did not complete successfully: exit code: 1
+2026-Jun-05 13:47:55.065322
+exit status 1
+2026-Jun-05 13:47:55.216219
+========================================
+2026-Jun-05 13:47:55.230397
+Deployment failed. Removing the new version of your application.
